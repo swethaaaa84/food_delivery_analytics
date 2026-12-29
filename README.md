@@ -1,7 +1,8 @@
 # Food Delivery Time Analytics
 
 Analyses what affects food delivery time and predicts it from order, rider and road conditions.
-
+**Live app:**
+https://fooddeliveryanalytics-awuapm4cun3omztyi5pxkk.streamlit.app/
 ## Data
 `Zomato Dataset.csv`: 45,584 orders, 20 columns. The data file is not included.
 
