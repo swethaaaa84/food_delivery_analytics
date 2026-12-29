@@ -1,7 +1,7 @@
-numpy
+streamlit
 pandas
+numpy
+plotly>=5.24
 matplotlib
 seaborn
 scikit-learn
-streamlit
-plotly>=5.24
